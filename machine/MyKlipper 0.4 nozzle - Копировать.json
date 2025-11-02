@@ -1,0 +1,9 @@
+{
+    "from": "User",
+    "inherits": "MyKlipper 0.4 nozzle",
+    "is_custom_defined": "0",
+    "name": "MyKlipper 0.4 nozzle - Копировать",
+    "print_host": "192.168.1.166:81",
+    "printer_settings_id": "MyKlipper 0.4 nozzle - Копировать",
+    "version": "2.1.1.0"
+}
